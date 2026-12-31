@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="695" height="806" viewBox="0 0 695 806" role="img" aria-label="mcp-smoke printing tool names, descriptions and input schemas as JSON">
+<title>mcp-smoke printing tool names, descriptions and input schemas as JSON</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace;font-size:14px;fill:#d1d7e0;white-space:pre}.p{fill:#57c26b}.f{fill:#f47067}.d{fill:#9198a1}.c{fill:#f0f6fc;font-weight:600}.k{fill:#6cb6ff}.s{fill:#96d0ff}</style>
+<rect x=".5" y=".5" width="694" height="805" rx="8" fill="#151b23" stroke="#3d444d"/>
+<path d="M1 36H694" stroke="#3d444d"/>
+<circle cx="20" cy="18" r="5" fill="#3d444d"/>
+<circle cx="38" cy="18" r="5" fill="#3d444d"/>
+<circle cx="56" cy="18" r="5" fill="#3d444d"/>
+<text xml:space="preserve" x="20" y="66" textLength="8.4" class="d">$</text>
+<text xml:space="preserve" x="36.8" y="66" textLength="294" class="c">mcp-smoke --list-tools | head -n 36</text>
+<text xml:space="preserve" x="20" y="86" textLength="8.4">[</text>
+<text xml:space="preserve" x="36.8" y="106" textLength="8.4">{</text>
+<text xml:space="preserve" x="53.6" y="126" textLength="50.4" class="k">&quot;name&quot;</text>
+<text xml:space="preserve" x="104" y="126" textLength="8.4">:</text>
+<text xml:space="preserve" x="120.8" y="126" textLength="42" class="s">&quot;add&quot;</text>
+<text xml:space="preserve" x="162.8" y="126" textLength="8.4">,</text>
+<text xml:space="preserve" x="53.6" y="146" textLength="109.2" class="k">&quot;description&quot;</text>
+<text xml:space="preserve" x="162.8" y="146" textLength="8.4">:</text>
+<text xml:space="preserve" x="179.6" y="146" textLength="159.6" class="s">&quot;Add two integers.&quot;</text>
+<text xml:space="preserve" x="339.2" y="146" textLength="8.4">,</text>
+<text xml:space="preserve" x="53.6" y="166" textLength="109.2" class="k">&quot;inputSchema&quot;</text>
+<text xml:space="preserve" x="162.8" y="166" textLength="25.2">: {</text>
+<text xml:space="preserve" x="70.4" y="186" textLength="50.4" class="k">&quot;type&quot;</text>
+<text xml:space="preserve" x="120.8" y="186" textLength="8.4">:</text>
+<text xml:space="preserve" x="137.6" y="186" textLength="67.2" class="s">&quot;object&quot;</text>
+<text xml:space="preserve" x="204.8" y="186" textLength="8.4">,</text>
+<text xml:space="preserve" x="70.4" y="206" textLength="100.8" class="k">&quot;properties&quot;</text>
+<text xml:space="preserve" x="171.2" y="206" textLength="25.2">: {</text>
+<text xml:space="preserve" x="87.2" y="226" textLength="25.2" class="k">&quot;a&quot;</text>
+<text xml:space="preserve" x="112.4" y="226" textLength="25.2">: {</text>
+<text xml:space="preserve" x="104" y="246" textLength="50.4" class="k">&quot;type&quot;</text>
+<text xml:space="preserve" x="154.4" y="246" textLength="8.4">:</text>
+<text xml:space="preserve" x="171.2" y="246" textLength="75.6" class="s">&quot;integer&quot;</text>
+<text xml:space="preserve" x="87.2" y="266" textLength="16.8">},</text>
+<text xml:space="preserve" x="87.2" y="286" textLength="25.2" class="k">&quot;b&quot;</text>
+<text xml:space="preserve" x="112.4" y="286" textLength="25.2">: {</text>
+<text xml:space="preserve" x="104" y="306" textLength="50.4" class="k">&quot;type&quot;</text>
+<text xml:space="preserve" x="154.4" y="306" textLength="8.4">:</text>
+<text xml:space="preserve" x="171.2" y="306" textLength="75.6" class="s">&quot;integer&quot;</text>
+<text xml:space="preserve" x="87.2" y="326" textLength="8.4">}</text>
+<text xml:space="preserve" x="70.4" y="346" textLength="16.8">},</text>
+<text xml:space="preserve" x="70.4" y="366" textLength="84" class="k">&quot;required&quot;</text>
+<text xml:space="preserve" x="154.4" y="366" textLength="25.2">: [</text>
+<text xml:space="preserve" x="87.2" y="386" textLength="25.2" class="s">&quot;a&quot;</text>
+<text xml:space="preserve" x="112.4" y="386" textLength="8.4">,</text>
+<text xml:space="preserve" x="87.2" y="406" textLength="25.2" class="s">&quot;b&quot;</text>
+<text xml:space="preserve" x="70.4" y="426" textLength="8.4">]</text>
+<text xml:space="preserve" x="53.6" y="446" textLength="8.4">}</text>
+<text xml:space="preserve" x="36.8" y="466" textLength="16.8">},</text>
+<text xml:space="preserve" x="36.8" y="486" textLength="8.4">{</text>
+<text xml:space="preserve" x="53.6" y="506" textLength="50.4" class="k">&quot;name&quot;</text>
+<text xml:space="preserve" x="104" y="506" textLength="8.4">:</text>
+<text xml:space="preserve" x="120.8" y="506" textLength="84" class="s">&quot;get_book&quot;</text>
+<text xml:space="preserve" x="204.8" y="506" textLength="8.4">,</text>
+<text xml:space="preserve" x="53.6" y="526" textLength="109.2" class="k">&quot;description&quot;</text>
+<text xml:space="preserve" x="162.8" y="526" textLength="8.4">:</text>
+<text xml:space="preserve" x="179.6" y="526" textLength="210" class="s">&quot;Look up a book by ISBN.&quot;</text>
+<text xml:space="preserve" x="389.6" y="526" textLength="8.4">,</text>
+<text xml:space="preserve" x="53.6" y="546" textLength="109.2" class="k">&quot;inputSchema&quot;</text>
+<text xml:space="preserve" x="162.8" y="546" textLength="25.2">: {</text>
+<text xml:space="preserve" x="70.4" y="566" textLength="50.4" class="k">&quot;type&quot;</text>
+<text xml:space="preserve" x="120.8" y="566" textLength="8.4">:</text>
+<text xml:space="preserve" x="137.6" y="566" textLength="67.2" class="s">&quot;object&quot;</text>
+<text xml:space="preserve" x="204.8" y="566" textLength="8.4">,</text>
+<text xml:space="preserve" x="70.4" y="586" textLength="100.8" class="k">&quot;properties&quot;</text>
+<text xml:space="preserve" x="171.2" y="586" textLength="25.2">: {</text>
+<text xml:space="preserve" x="87.2" y="606" textLength="50.4" class="k">&quot;isbn&quot;</text>
+<text xml:space="preserve" x="137.6" y="606" textLength="25.2">: {</text>
+<text xml:space="preserve" x="104" y="626" textLength="50.4" class="k">&quot;type&quot;</text>
+<text xml:space="preserve" x="154.4" y="626" textLength="8.4">:</text>
+<text xml:space="preserve" x="171.2" y="626" textLength="67.2" class="s">&quot;string&quot;</text>
+<text xml:space="preserve" x="87.2" y="646" textLength="8.4">}</text>
+<text xml:space="preserve" x="70.4" y="666" textLength="16.8">},</text>
+<text xml:space="preserve" x="70.4" y="686" textLength="84" class="k">&quot;required&quot;</text>
+<text xml:space="preserve" x="154.4" y="686" textLength="25.2">: [</text>
+<text xml:space="preserve" x="87.2" y="706" textLength="50.4" class="s">&quot;isbn&quot;</text>
+<text xml:space="preserve" x="70.4" y="726" textLength="8.4">]</text>
+<text xml:space="preserve" x="53.6" y="746" textLength="8.4">}</text>
+<text xml:space="preserve" x="36.8" y="766" textLength="16.8">},</text>
+<text xml:space="preserve" x="36.8" y="786" textLength="8.4">{</text>
+</svg>

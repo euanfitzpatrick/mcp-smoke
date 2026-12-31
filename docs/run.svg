@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="695" height="246" viewBox="0 0 695 246" role="img" aria-label="mcp-smoke running the sample suite: four tests pass">
+<title>mcp-smoke running the sample suite: four tests pass</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace;font-size:14px;fill:#d1d7e0;white-space:pre}.p{fill:#57c26b}.f{fill:#f47067}.d{fill:#9198a1}.c{fill:#f0f6fc;font-weight:600}.k{fill:#6cb6ff}.s{fill:#96d0ff}</style>
+<rect x=".5" y=".5" width="694" height="245" rx="8" fill="#151b23" stroke="#3d444d"/>
+<path d="M1 36H694" stroke="#3d444d"/>
+<circle cx="20" cy="18" r="5" fill="#3d444d"/>
+<circle cx="38" cy="18" r="5" fill="#3d444d"/>
+<circle cx="56" cy="18" r="5" fill="#3d444d"/>
+<text xml:space="preserve" x="20" y="66" textLength="8.4" class="d">$</text>
+<text xml:space="preserve" x="36.8" y="66" textLength="75.6" class="c">mcp-smoke</text>
+<text xml:space="preserve" x="20" y="86" textLength="411.6" class="d">RESULT  TEST                     TOOL        TIME</text>
+<text xml:space="preserve" x="20" y="106" textLength="411.6" class="d">------  -----------------------  --------  ------</text>
+<text xml:space="preserve" x="20" y="126" textLength="33.6" class="p">PASS</text>
+<text xml:space="preserve" x="87.2" y="126" textLength="344.4">adds two numbers         add       8.5 ms</text>
+<text xml:space="preserve" x="20" y="146" textLength="33.6" class="p">PASS</text>
+<text xml:space="preserve" x="87.2" y="146" textLength="344.4">finds a book             get_book  4.5 ms</text>
+<text xml:space="preserve" x="20" y="166" textLength="33.6" class="p">PASS</text>
+<text xml:space="preserve" x="87.2" y="166" textLength="344.4">greets by name           greet     3.6 ms</text>
+<text xml:space="preserve" x="20" y="186" textLength="33.6" class="p">PASS</text>
+<text xml:space="preserve" x="87.2" y="186" textLength="344.4">rejects an unknown ISBN  get_book  3.2 ms</text>
+<text xml:space="preserve" x="20" y="226" textLength="67.2" class="p">4 passed</text>
+<text xml:space="preserve" x="87.2" y="226" textLength="8.4">,</text>
+<text xml:space="preserve" x="104" y="226" textLength="67.2">0 failed</text>
+<text xml:space="preserve" x="171.2" y="226" textLength="193.2">, 19.8 ms in tool calls</text>
+</svg>

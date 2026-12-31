@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="695" height="426" viewBox="0 0 695 426" role="img" aria-label="mcp-smoke reporting three failed tests and the reason for each">
+<title>mcp-smoke reporting three failed tests and the reason for each</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace;font-size:14px;fill:#d1d7e0;white-space:pre}.p{fill:#57c26b}.f{fill:#f47067}.d{fill:#9198a1}.c{fill:#f0f6fc;font-weight:600}.k{fill:#6cb6ff}.s{fill:#96d0ff}</style>
+<rect x=".5" y=".5" width="694" height="425" rx="8" fill="#151b23" stroke="#3d444d"/>
+<path d="M1 36H694" stroke="#3d444d"/>
+<circle cx="20" cy="18" r="5" fill="#3d444d"/>
+<circle cx="38" cy="18" r="5" fill="#3d444d"/>
+<circle cx="56" cy="18" r="5" fill="#3d444d"/>
+<text xml:space="preserve" x="20" y="66" textLength="8.4" class="d">$</text>
+<text xml:space="preserve" x="36.8" y="66" textLength="260.4" class="c">mcp-smoke examples/failing.yaml</text>
+<text xml:space="preserve" x="20" y="86" textLength="369.6" class="d">RESULT  TEST              TOOL          TIME</text>
+<text xml:space="preserve" x="20" y="106" textLength="369.6" class="d">------  ----------------  --------  --------</text>
+<text xml:space="preserve" x="20" y="126" textLength="33.6" class="f">FAIL</text>
+<text xml:space="preserve" x="87.2" y="126" textLength="302.4">adds two numbers  add         8.6 ms</text>
+<text xml:space="preserve" x="20" y="146" textLength="33.6" class="f">FAIL</text>
+<text xml:space="preserve" x="87.2" y="146" textLength="302.4">responds quickly  wait      220.5 ms</text>
+<text xml:space="preserve" x="20" y="166" textLength="33.6" class="f">FAIL</text>
+<text xml:space="preserve" x="87.2" y="166" textLength="302.4">finds a book      get_book    4.8 ms</text>
+<text xml:space="preserve" x="20" y="186" textLength="33.6" class="p">PASS</text>
+<text xml:space="preserve" x="87.2" y="186" textLength="302.4">greets by name    greet       2.8 ms</text>
+<text xml:space="preserve" x="20" y="226" textLength="75.6">Failures:</text>
+<text xml:space="preserve" x="36.8" y="246" textLength="134.4">adds two numbers</text>
+<text xml:space="preserve" x="53.6" y="266" textLength="243.6">- &#x27;result&#x27;: expected 6, got 5</text>
+<text xml:space="preserve" x="36.8" y="286" textLength="134.4">responds quickly</text>
+<text xml:space="preserve" x="53.6" y="306" textLength="268.8">- took 220.5 ms, limit is 100 ms</text>
+<text xml:space="preserve" x="36.8" y="326" textLength="100.8">finds a book</text>
+<text xml:space="preserve" x="53.6" y="346" textLength="210">- missing key &#x27;publisher&#x27;</text>
+<text xml:space="preserve" x="53.6" y="366" textLength="470.4">- &#x27;author.name&#x27;: &quot;Jane Austen&quot; does not match /^Charles/</text>
+<text xml:space="preserve" x="20" y="406" textLength="67.2" class="p">1 passed</text>
+<text xml:space="preserve" x="87.2" y="406" textLength="8.4">,</text>
+<text xml:space="preserve" x="104" y="406" textLength="67.2" class="f">3 failed</text>
+<text xml:space="preserve" x="171.2" y="406" textLength="201.6">, 236.7 ms in tool calls</text>
+</svg>

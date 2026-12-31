@@ -1,6 +1,6 @@
 <div align="center">
 
-# mcp-smoke
+# MCP Smoke Test
 
 Smoke tests for MCP servers, defined in YAML.
 

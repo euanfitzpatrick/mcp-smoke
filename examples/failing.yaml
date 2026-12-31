@@ -1,0 +1,32 @@
+# Fails on purpose, to show how failures are reported.
+server:
+  command: python
+  args: [server.py]
+
+tests:
+  - name: adds two numbers
+    tool: add
+    arguments: {a: 2, b: 3}
+    expect:
+      values:
+        result: 6
+
+  - name: responds quickly
+    tool: wait
+    arguments: {seconds: 0.2}
+    expect:
+      max_latency_ms: 100
+
+  - name: finds a book
+    tool: get_book
+    arguments: {isbn: "978-0141439518"}
+    expect:
+      required_keys: [title, publisher]
+      matches:
+        author.name: "^Charles"
+
+  - name: greets by name
+    tool: greet
+    arguments: {name: Ada}
+    expect:
+      matches: "^Hello, Ada$"

@@ -1,0 +1,44 @@
+server:
+  command: python
+  args: [examples/server.py]
+
+timeout_ms: 10000
+
+tests:
+  - name: adds two numbers
+    tool: add
+    arguments: {a: 2, b: 3}
+    expect:
+      values:
+        result: 5
+      max_latency_ms: 1000
+
+  - name: finds a book
+    tool: get_book
+    arguments:
+      isbn: "978-0141439518"
+    expect:
+      required_keys: [title, author.name]
+      values:
+        year: 1813
+      matches:
+        author.name: "Austen$"
+      schema:
+        type: object
+        required: [isbn, title]
+        properties:
+          isbn: {type: string}
+          year: {type: integer, minimum: 1450}
+
+  - name: greets by name
+    tool: greet
+    arguments: {name: Ada}
+    expect:
+      matches: "^Hello, Ada$"
+
+  - name: rejects an unknown ISBN
+    tool: get_book
+    arguments: {isbn: "000"}
+    expect:
+      error: true
+      matches: "no book with ISBN 000"
